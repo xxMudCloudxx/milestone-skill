@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Dev Pipeline"
+  short_description: "Route milestone slices, review results, and sync delivery docs"
+  default_prompt: "Use $product-dev-pipeline to act as the main orchestrator for milestone-based development, including task routing, review gates, docs sync, and atomic commit boundaries."

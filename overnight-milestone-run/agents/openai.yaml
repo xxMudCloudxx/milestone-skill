@@ -1,0 +1,4 @@
+interface:
+  display_name: "Overnight Milestone Run"
+  short_description: "夜间无人值守里程碑推进：worker/reviewer/opus 三层编排，slice-index 断点恢复，handoff.md 交接"
+  default_prompt: "Use $overnight-milestone-run to resume the current milestone batch from slice-index.md and keep running until the target milestone is done, then write handoff.md and stop."
